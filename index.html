@@ -157,7 +157,7 @@ section,footer{scroll-margin-top:60px;}
 .hv-seg i{display:block;position:relative;height:2px;overflow:hidden;background:rgba(255,255,255,.18);transition:background-color .2s ease;}
 .hv-seg b{position:absolute;inset:0;background:var(--accent);transform:scaleX(0);transform-origin:left;}
 .hv-seg.is-done b{transform:scaleX(1);}
-.hv-seg.is-on b{animation:llenar 6s linear forwards;}
+.hv-seg.is-on b{animation:llenar 4s linear forwards;}
 .hv:hover .hv-seg.is-on b,.hv.pausa .hv-seg.is-on b{animation-play-state:paused;}
 .hv-seg:hover i{background:rgba(255,255,255,.4);}
 @keyframes llenar{to{transform:scaleX(1);}}
@@ -407,8 +407,8 @@ section,footer{scroll-margin-top:60px;}
       <div class="hv" role="group" aria-label="Trabajos de PRAGMA">
         <a class="hv-marco" href="#caso-rada" aria-label="Ver el proyecto: Vivienda en Rada Tilly">
           <img class="hv-img is-on" src="assets/img/rada-comedor.jpg" width="1200" height="584" fetchpriority="high" decoding="async" style="object-position:50% 50%" data-tag="RENDER · INTERIORES EN RADA TILLY" data-href="#caso-rada" data-caso="Vivienda en Rada Tilly" alt="Render del comedor de una vivienda en Rada Tilly">
+          <img class="hv-img" src="assets/img/cocina-retoque.jpg" width="1200" height="1599" fetchpriority="low" decoding="async" style="object-position:50% 78%" data-tag="RENDER · COCINA A MEDIDA" data-href="#caso-cocina" data-caso="Cocina a medida" alt="Render de una cocina a medida con alacenas de madera clara y luz bajo los muebles">
           <img class="hv-img" src="assets/img/relevamiento-hoja.jpg" width="1200" height="1698" fetchpriority="low" decoding="async" style="object-position:50% 34%" data-tag="PLANOS · RELEVAMIENTO DE UNA VIVIENDA" data-href="#caso-relevamiento" data-caso="Relevamiento de una vivienda" alt="Plantas y cortes del relevamiento de una vivienda">
-          <img class="hv-img" src="assets/img/cocina-render.jpg" width="1200" height="1600" fetchpriority="low" decoding="async" style="object-position:50% 54%" data-tag="RENDER · COCINA A MEDIDA" data-href="#caso-cocina" data-caso="Cocina a medida" alt="Render de una cocina a medida con alacenas de madera">
           <img class="hv-img" src="assets/img/cocina-manual.jpg" width="1200" height="848" fetchpriority="low" decoding="async" style="object-position:50% 50%" data-tag="DOCUMENTACIÓN · MANUAL DE ARMADO" data-href="#caso-cocina" data-caso="Cocina a medida" alt="Hoja del manual de armado de una cocina a medida">
           <span class="esq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
           <span class="hv-ver" aria-hidden="true">VER EL PROYECTO →</span>
@@ -416,8 +416,8 @@ section,footer{scroll-margin-top:60px;}
         <div class="hv-barra" aria-hidden="true"><span class="hv-tag">RENDER · INTERIORES EN RADA TILLY</span><span class="hv-num">01 / 04</span></div>
         <div class="hv-segs">
           <button class="hv-seg is-on" type="button" aria-label="Imagen 1 de 4: render de interiores en Rada Tilly"><i><b></b></i></button>
-          <button class="hv-seg" type="button" aria-label="Imagen 2 de 4: planos de un relevamiento"><i><b></b></i></button>
-          <button class="hv-seg" type="button" aria-label="Imagen 3 de 4: render de una cocina a medida"><i><b></b></i></button>
+          <button class="hv-seg" type="button" aria-label="Imagen 2 de 4: render de una cocina a medida"><i><b></b></i></button>
+          <button class="hv-seg" type="button" aria-label="Imagen 3 de 4: planos de un relevamiento"><i><b></b></i></button>
           <button class="hv-seg" type="button" aria-label="Imagen 4 de 4: manual de armado de la cocina"><i><b></b></i></button>
         </div>
       </div>
@@ -669,7 +669,7 @@ section,footer{scroll-margin-top:60px;}
     ioFijo.observe(hero); ioFijo.observe(contacto);
   }
 
-  /* 4. VISOR DE LA PORTADA — cada imagen 6 s; el segmento se llena como una historia de
+  /* 4. VISOR DE LA PORTADA — cada imagen 4 s; el segmento se llena como una historia de
      Instagram. Tocar un segmento salta a esa imagen; con el mouse encima, se detiene. */
   var hv = document.querySelector('.hv');
   if (hv) {
