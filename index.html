@@ -270,6 +270,7 @@ section,footer{scroll-margin-top:60px;}
 .caso-tag{display:block;font-family:var(--mono);font-size:12px;letter-spacing:1.5px;color:var(--accent-claro);}
 .caso h3{font-family:var(--display);font-weight:800;font-size:clamp(23px,2.8vw,30px);margin:8px 0 10px;}
 .caso > p{max-width:62ch;font-size:17px;color:var(--texto);}
+.caso > p.caso-nota{margin-top:10px;font-family:var(--mono);font-size:12px;letter-spacing:.3px;color:var(--gris-medio);}
 .galeria{margin-top:24px;display:grid;gap:12px;}
 .g3{grid-template-columns:repeat(3,1fr);}
 .g2{grid-template-columns:3fr 2fr;align-items:start;}
@@ -405,20 +406,22 @@ section,footer{scroll-margin-top:60px;}
         </div>
       </div>
       <div class="hv" role="group" aria-label="Trabajos de PRAGMA">
-        <a class="hv-marco" href="#caso-rada" aria-label="Ver el proyecto: Vivienda en Rada Tilly">
-          <img class="hv-img is-on" src="assets/img/rada-comedor.jpg" width="1200" height="584" fetchpriority="high" decoding="async" style="object-position:50% 50%" data-tag="RENDER · INTERIORES EN RADA TILLY" data-href="#caso-rada" data-caso="Vivienda en Rada Tilly" alt="Render del comedor de una vivienda en Rada Tilly">
+        <a class="hv-marco" href="#caso-medio-punto" aria-label="Ver el proyecto: Cielo de medio punto">
+          <img class="hv-img is-on" src="assets/img/medio-punto-frontal.jpg" width="1080" height="1440" fetchpriority="high" decoding="async" style="object-position:50% 30%" data-tag="RENDER · CIELO DE MEDIO PUNTO" data-href="#caso-medio-punto" data-caso="Cielo de medio punto" alt="Render del frente de una casa al atardecer: dos volúmenes con arcos de medio punto vidriados y celosías de ladrillo">
+          <img class="hv-img" src="assets/img/rada-comedor.jpg" width="1200" height="584" fetchpriority="low" decoding="async" style="object-position:50% 50%" data-tag="RENDER · INTERIORES EN RADA TILLY" data-href="#caso-rada" data-caso="Vivienda en Rada Tilly" alt="Render del comedor de una vivienda en Rada Tilly">
           <img class="hv-img" src="assets/img/cocina-retoque.jpg" width="1200" height="1599" fetchpriority="low" decoding="async" style="object-position:50% 78%" data-tag="RENDER · COCINA A MEDIDA" data-href="#caso-cocina" data-caso="Cocina a medida" alt="Render de una cocina a medida con alacenas de madera clara y luz bajo los muebles">
           <img class="hv-img" src="assets/img/relevamiento-hoja.jpg" width="1200" height="1698" fetchpriority="low" decoding="async" style="object-position:50% 34%" data-tag="PLANOS · RELEVAMIENTO DE UNA VIVIENDA" data-href="#caso-relevamiento" data-caso="Relevamiento de una vivienda" alt="Plantas y cortes del relevamiento de una vivienda">
           <img class="hv-img" src="assets/img/cocina-manual.jpg" width="1200" height="848" fetchpriority="low" decoding="async" style="object-position:50% 50%" data-tag="DOCUMENTACIÓN · MANUAL DE ARMADO" data-href="#caso-cocina" data-caso="Cocina a medida" alt="Hoja del manual de armado de una cocina a medida">
           <span class="esq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
           <span class="hv-ver" aria-hidden="true">VER EL PROYECTO →</span>
         </a>
-        <div class="hv-barra" aria-hidden="true"><span class="hv-tag">RENDER · INTERIORES EN RADA TILLY</span><span class="hv-num">01 / 04</span></div>
+        <div class="hv-barra" aria-hidden="true"><span class="hv-tag">RENDER · CIELO DE MEDIO PUNTO</span><span class="hv-num">01 / 05</span></div>
         <div class="hv-segs">
-          <button class="hv-seg is-on" type="button" aria-label="Imagen 1 de 4: render de interiores en Rada Tilly"><i><b></b></i></button>
-          <button class="hv-seg" type="button" aria-label="Imagen 2 de 4: render de una cocina a medida"><i><b></b></i></button>
-          <button class="hv-seg" type="button" aria-label="Imagen 3 de 4: planos de un relevamiento"><i><b></b></i></button>
-          <button class="hv-seg" type="button" aria-label="Imagen 4 de 4: manual de armado de la cocina"><i><b></b></i></button>
+          <button class="hv-seg is-on" type="button" aria-label="Imagen 1 de 5: render de Cielo de medio punto"><i><b></b></i></button>
+          <button class="hv-seg" type="button" aria-label="Imagen 2 de 5: render de interiores en Rada Tilly"><i><b></b></i></button>
+          <button class="hv-seg" type="button" aria-label="Imagen 3 de 5: render de una cocina a medida"><i><b></b></i></button>
+          <button class="hv-seg" type="button" aria-label="Imagen 4 de 5: planos de un relevamiento"><i><b></b></i></button>
+          <button class="hv-seg" type="button" aria-label="Imagen 5 de 5: manual de armado de la cocina"><i><b></b></i></button>
         </div>
       </div>
     </div>
@@ -546,6 +549,23 @@ section,footer{scroll-margin-top:60px;}
         <figure class="reveal"><div class="marco"><img src="assets/img/gcba-lamina.jpg" width="1151" height="791" loading="lazy" decoding="async" alt="Lámina técnica de un corte de vivienda"></div><figcaption>Lámina de corte</figcaption></figure>
         <figure class="reveal"><div class="marco"><img src="assets/img/gcba-sanitaria.jpg" width="607" height="416" loading="lazy" decoding="async" alt="Isométrica de la instalación sanitaria de una vivienda"></div><figcaption>Instalación sanitaria</figcaption></figure>
         <figure class="reveal"><div class="marco"><img src="assets/img/gcba-axonometrica.jpg" width="379" height="436" loading="lazy" decoding="async" alt="Axonométrica general de una vivienda"></div><figcaption>Axonométrica</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="caso" id="caso-medio-punto">
+      <span class="caso-tag reveal">PROYECTO DE VIVIENDA · RENDERS</span>
+      <h3 class="reveal">Cielo de medio punto</h3>
+      <p class="reveal">Una de las casas de un condominio, en un terreno de 14 × 10 m: la vivienda y el estudio, con un patio central entre los dos. La bóveda, que termina en un arco de medio punto, vincula la calle con el interior sin perder intimidad; la estructura queda a la vista y la celosía de ladrillo va en lugar de la cortina.</p>
+      <p class="caso-nota reveal">Ejercicio académico de diseño (FADU-UBA). Renders con postproducción por IA: imágenes ilustrativas.</p>
+      <div class="galeria g3">
+        <figure class="reveal"><div class="marco"><img src="assets/img/medio-punto-frontal.jpg" width="1080" height="1440" loading="lazy" decoding="async" alt="Render del frente sobre la calle: el estudio y la vivienda, cada uno con su arco de medio punto, y el ingreso entre los dos"></div><figcaption>El frente</figcaption></figure>
+        <figure class="reveal"><div class="marco"><img src="assets/img/medio-punto-lejana.jpg" width="1080" height="1440" loading="lazy" decoding="async" alt="Render de la casa vista desde la plaza de enfrente, al anochecer"></div><figcaption>Desde la plaza</figcaption></figure>
+        <figure class="reveal"><div class="marco"><img src="assets/img/medio-punto-ingreso.jpg" width="1080" height="1440" loading="lazy" decoding="async" alt="Render del ingreso: el arco vidriado del estudio, la puerta y la celosía de ladrillo"></div><figcaption>El ingreso</figcaption></figure>
+      </div>
+      <div class="galeria g3">
+        <figure class="reveal"><div class="marco"><img src="assets/img/medio-punto-doble-altura.jpg" width="1080" height="1440" loading="lazy" decoding="async" alt="Render de la doble altura de la vivienda: estar, escalera y cocina al fondo, con la estructura a la vista"></div><figcaption>La doble altura</figcaption></figure>
+        <figure class="reveal"><div class="marco"><img src="assets/img/medio-punto-cocina.jpg" width="1080" height="1440" loading="lazy" decoding="async" alt="Render de la cocina con mesada curva, el comedor y la celosía de ladrillo al fondo"></div><figcaption>La cocina y la celosía</figcaption></figure>
+        <figure class="reveal"><div class="marco"><img src="assets/img/medio-punto-escalera.jpg" width="1080" height="1440" loading="lazy" decoding="async" alt="Render de la escalera de tramo macizo que sigue como bajo mesada"></div><figcaption>La escalera</figcaption></figure>
       </div>
     </article>
   </div>
